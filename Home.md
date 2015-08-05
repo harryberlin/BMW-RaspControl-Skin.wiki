@@ -1,6 +1,6 @@
 Welcome to the BMW-RaspControl-Skin Gitpage!
 
-**# NOTE: all of released files are beta state!** <-- should be red Text
+**NOTE: ALL OF RELEASED FILES ARE IN BETA STATE!**
 
 ![](https://github.com/harryberlin/BMW-RaspControl-Skin/blob/master/wiki_pagefiles/Skinicon.png)
 
