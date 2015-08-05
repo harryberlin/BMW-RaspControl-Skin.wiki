@@ -8,4 +8,5 @@ The full CarPc Project with Rasperry Pi for BMW E39, E46 can be found on this si
 Check the Forum for current discussions:
 [BMW RaspControl Forum](http://www.bmwraspcontrol.de/board/index.php)
 
-download from this page: [BMW-RaspControl-Skin](https://github.com/harryberlin/BMW-RaspControl-Skin)
+Download the last skin version from this page: 
+[BMW-RaspControl-Skin](https://github.com/harryberlin/BMW-RaspControl-Skin)
