@@ -1,3 +1,11 @@
+Welcome to the BMW-RaspControl-Skin wiki!
+
 ![](https://github.com/harryberlin/BMW-RaspControl-Skin/blob/master/wiki_pagefiles/Skinicon.png)
 
-Welcome to the BMW-RaspControl-Skin wiki!
+The full CarPc with Rasperry Pi for BMW E39, E46 can be found on this site: 
+[bmwraspcontrol.de](http://www.bmwraspcontrol.de)
+
+Check the Forum for current discussions:
+[BMW RaspControl Forum](http://www.bmwraspcontrol.de/board/index.php)
+
+download from this page: [BMW-RaspControl-Skin](https://github.com/harryberlin/BMW-RaspControl-Skin)
